@@ -1,10 +1,12 @@
-# Multi-Object Tracking — Capability Overview
+# Multi-Object Tracking — Research Overview
 
 **Earlier observations (t−2, t−1) → Current observation (t)**
 
-[![Illustrative top-down view of vehicles retaining IDs 17 and 24 across three successive observations.](../../assets/v1-tracking-identity-cover.jpg)](Visuals.md)
+![Illustrative top-down view of vehicles retaining IDs 17 and 24 across three successive observations.](../../assets/v1-tracking-identity-cover.jpg)
 
 *Concept illustration — Faded vehicles represent earlier observations; solid vehicles represent the current observation. Each vehicle retains its ID (17 or 24) across time, illustrating temporal association rather than independent detections. Actual V1 research outputs appear in the gallery.*
+
+## Research Notes
 
 **Research question:** Can detections be associated across successive frames while retaining useful observations and persistent object identities?
 
@@ -16,17 +18,13 @@
 
 **What this does not prove:** These box-matching statistics do not by themselves quantify identity persistence, and a single tracked still cannot establish tracking accuracy or operational reliability.
 
-## Research materials
+## Visual Demonstrations
 
-**[Visual Gallery](Visuals.md) · [Capability Report (PDF excerpt, 16 pages)](Report_Excerpt.pdf)**
+[Open the Visual Gallery](Visuals.md) — archived model outputs, comparisons, failure cases and measured results.
 
-The capability report reproduces selected original V1 report pages; shared methodology and limitations may overlap other excerpts.
+## Research Documentation
 
-## Supporting evidence
+- [Technical Research Report (PDF excerpt, 16 pages)](Report_Excerpt.pdf) — original methodology and results for this research area; shared methodology may overlap the other report excerpts.
+- [Browse Multi-Object Tracking Documentation](Research_Documentation.md) — historical project log, source code and supporting evidence.
 
-- [Experimental results](../../Experimental_Results.md#tracking-failure-investigation) — measured development comparisons.
-- [Raw versus tracked results](../../../../results/benchmark/raw_vs_tracked_overall.csv) · [Comparison plot](../../../../results/benchmark/plots/06_raw_yolo_vs_bytetrack.pdf)
-- [Project development log](../../V1_project_log.md)
-- [Source code](../../../../src/) · [Configurations](../../../../configs/)
-
-[Full V1 Technical Report (46 pages)](../../DriveScene_V1_FinalReport.pdf) · [V1 Home](../../../../README.md)
+[Back to research areas](../../Visuals.md)

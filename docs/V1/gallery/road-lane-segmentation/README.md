@@ -1,8 +1,10 @@
-# Road and Lane Semantic Segmentation — Capability Overview
+# Road and Lane Semantic Segmentation — Research Overview
 
-[![Illustrative blue and purple drivable-area masks with yellow lane marking pixels.](../../assets/v1-road-lane-segmentation-concept.jpg)](Visuals.md)
+![Illustrative blue and purple drivable-area masks with yellow lane marking pixels.](../../assets/v1-road-lane-segmentation-concept.jpg)
 
 *Concept illustration — Classifying road regions and lane markings per pixel. Blue denotes main drivable area, purple denotes alternative drivable area, and yellow denotes lane markings. Not a measured research output.*
+
+## Research Notes
 
 **Research question:** Learn pixel-level road, drivable-area and lane-marking labels and compare segmentation architectures on the small BDD100K development dataset.
 
@@ -14,17 +16,13 @@
 
 **What this does not prove:** Architecture and initialization both changed. The limited validation split does not isolate either cause or establish independent test accuracy, and predicted road labels are not proof of safe free space.
 
-## Research materials
+## Visual Demonstrations
 
-**[Visual Gallery](Visuals.md) · [Capability Report (PDF excerpt, 11 pages)](Report_Excerpt.pdf)**
+[Open the Visual Gallery](Visuals.md) — archived model outputs, comparisons, failure cases and measured results.
 
-The capability report reproduces selected original V1 report pages; shared methodology and limitations may overlap other excerpts.
+## Research Documentation
 
-## Supporting evidence
+- [Technical Research Report (PDF excerpt, 11 pages)](Report_Excerpt.pdf) — original methodology and results for this research area; shared methodology may overlap the other report excerpts.
+- [Browse Road and Lane Semantic Segmentation Documentation](Research_Documentation.md) — historical project log, source code and supporting evidence.
 
-- [Experimental results](../../Experimental_Results.md#semantic-segmentation) — measured development comparisons.
-- [Class-level segmentation IoU and comparison](../../Experimental_Results.md#semantic-segmentation)
-- [Project development log](../../V1_project_log.md)
-- [Source code](../../../../src/) · [Configurations](../../../../configs/)
-
-[Full V1 Technical Report (46 pages)](../../DriveScene_V1_FinalReport.pdf) · [V1 Home](../../../../README.md)
+[Back to research areas](../../Visuals.md)
