@@ -30,6 +30,10 @@ F1 balances precision and recall. IoU measures overlap with the reference annota
 - **Multi-object tracking:** Investigated detections lost during tracking, activation rules, confidence settings, identity switches and image resolution.
 - **Semantic segmentation:** Prepared training masks, investigated U-Net background collapse and loss functions, and compared U-Net with pretrained DeepLabV3.
 
+## Start here
+
+[Explore the Three Research Areas](docs/V1/Visuals.md)
+
 ## Research Documentation
 
 [Browse all research documentation](docs/V1/README.md) — technical report, historical project log, source code, experimental data, and supporting evidence.
