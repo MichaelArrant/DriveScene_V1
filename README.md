@@ -1,6 +1,6 @@
 # DriveScene V1 - 2026
 
-[![Silver sports sedan driving toward a city skyline at sunset](docs/V1/assets/banner.webp)](docs/V1/Visuals.md)
+[![DriveScene V1 — Dash Computer Vision. Three vehicles tracked with colored paths and IDs 4, 9, and 17. Explore the research.](docs/V1/assets/banner.webp)](docs/V1/Visuals.md)
 
 Independent computer vision research by **Michael Arrant**. DriveScene V1 investigates how camera-based perception detects objects, follows them over time and identifies road and lane regions using BDD100K driving data. The emphasis is on measuring performance, understanding failure cases and evaluating improvements — **not a road-ready driving system**.
 
