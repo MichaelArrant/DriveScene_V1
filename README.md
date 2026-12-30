@@ -1,6 +1,6 @@
 # DriveScene V1 - 2026
 
-[![Illustration of camera-based driving perception with vehicle and pedestrian detection, tracking, and road segmentation](docs/V1/assets/banner.jpg)](docs/V1/Visuals.md)
+[![Silver sports sedan driving toward a city skyline at sunset](docs/V1/assets/banner.webp)](docs/V1/Visuals.md)
 
 Independent computer vision research by **Michael Arrant**. DriveScene V1 investigates how camera-based perception detects objects, follows them over time and identifies road and lane regions using BDD100K driving data. The emphasis is on measuring performance, understanding failure cases and evaluating improvements — **not a road-ready driving system**.
 
